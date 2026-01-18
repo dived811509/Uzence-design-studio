@@ -1,0 +1,94 @@
+/* ===== BASE GRID ===== */
+.grid {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #202124;
+  background: #ffffff;
+}
+
+/* ===== HEADER ===== */
+.grid-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #dadce0;
+}
+
+.grid-header-cell {
+  font-weight: 600;
+  text-align: left;
+  padding: 6px 8px;
+  border-right: 1px solid #dadce0;
+  user-select: none;
+  cursor: default;
+}
+
+/* ===== ROWS ===== */
+.grid-row {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.grid-row:hover {
+  background-color: #f1f3f4;
+}
+
+/* Zebra striping (Sheets-style subtle) */
+.grid-row:nth-child(even) {
+  background-color: #fcfcfc;
+}
+
+/* ===== CELLS ===== */
+.grid-cell {
+  padding: 6px 8px;
+  border-right: 1px solid #e0e0e0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: inherit;
+}
+
+/* ===== FOCUSED CELL (keyboard navigation) ===== */
+.grid-cell-focused {
+  position: relative;
+  z-index: 2;
+  box-shadow: inset 0 0 0 2px #1a73e8;
+  background-color: #e8f0fe;
+}
+
+/* ===== EDITING CELL ===== */
+.grid-cell-editing {
+  background-color: #ffffff;
+  box-shadow: inset 0 0 0 2px #1a73e8;
+}
+
+/* Editor input (Excel-like) */
+.grid-cell-editing input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  padding: 0;
+  background: transparent;
+}
+
+/* ===== SORT INDICATOR ===== */
+.grid-sort-indicator {
+  margin-left: 4px;
+  font-size: 10px;
+  color: #5f6368;
+}
+
+/* ===== SCROLLBAR (Sheets-style) ===== */
+.grid ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.grid ::-webkit-scrollbar-thumb {
+  background: #c4c7c5;
+  border-radius: 6px;
+}
+
+.grid ::-webkit-scrollbar-track {
+  background: #f1f3f4;
+}

@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --grid-bg: #ffffff;
+  --grid-border: #e5e7eb;
+  --grid-header: #f9fafb;
+  --grid-focus: #2563eb;
+}
+[role="gridcell"]:focus {
+  outline: none;
+}
